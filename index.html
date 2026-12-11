@@ -1,0 +1,518 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quán Hủ Tiếu LUCKY — 126B Nguyễn Trung Trực, Phường Long An, Tây Ninh</title>
+  <meta name="description" content="Quán Hủ Tiếu LUCKY tại 126B Nguyễn Trung Trực, Phường Long An, Tỉnh Tây Ninh. Mở cửa từ 06:00 sáng đến khi hết (thường khoảng 07:00). Thực đơn: Sườn, Hải sản, Thập cẩm, Giò heo, Lòng heo.">
+  <meta name="theme-color" content="#8C2D19">
+
+  <!-- Open Graph / Social Sharing -->
+  <meta property="og:type" content="restaurant">
+  <meta property="og:title" content="Quán Hủ Tiếu LUCKY — Bữa Sáng Đậm Đà Tại Tây Ninh">
+  <meta property="og:description" content="Hủ tiếu Sườn, Hải sản, Thập cẩm, Giò heo, Lòng heo (40.000đ - 45.000đ). Mở cửa từ 6h sáng đến khi hết (thường 7h). Đ/c: 126B Nguyễn Trung Trực, Phường Long An, Tỉnh Tây Ninh.">
+  <meta property="og:locale" content="vi_VN">
+
+  <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg">
+  <link rel="stylesheet" href="./styles.css">
+
+  <!-- Structured Data (Schema.org) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Restaurant",
+    "name": "Quán Hủ Tiếu LUCKY",
+    "servesCuisine": "Vietnamese",
+    "priceRange": "40.000đ - 45.000đ",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "126B Nguyễn Trung Trực, Phường Long An",
+      "addressRegion": "Tây Ninh",
+      "addressCountry": "VN"
+    },
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": [
+          "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"
+        ],
+        "opens": "06:00",
+        "closes": "07:00"
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <!-- Skip Link for Keyboard & Screen Reader Users -->
+  <a class="skip-link" href="#noi-dung-chinh">Bỏ qua thanh công cụ, đến nội dung chính</a>
+
+  <!-- Live Status Announcer for Screen Readers -->
+  <div id="live-announcer" class="visually-hidden" aria-live="polite" aria-atomic="true"></div>
+
+  <!-- Accessibility Toolbar -->
+  <section class="a11y-bar" aria-label="Công cụ hỗ trợ tiếp cận">
+    <div class="container a11y-bar__inner">
+      <div class="a11y-bar__title">
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+          <circle cx="12" cy="4.5" r="2.2" fill="currentColor"/>
+          <path d="M4 8.5h16M12 8.5v5.5m0 0-3.5 6.5m3.5-6.5 3.5 6.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+        </svg>
+        <span>Hỗ trợ tiếp cận:</span>
+      </div>
+
+      <div class="a11y-bar__controls" role="group" aria-label="Tùy chỉnh hiển thị và âm thanh">
+        <div class="a11y-group" role="group" aria-label="Chọn cỡ chữ">
+          <button type="button" class="a11y-btn" data-font-scale="normal" aria-pressed="true" aria-label="Cỡ chữ mặc định">
+            Cỡ chữ: Chuẩn
+          </button>
+          <button type="button" class="a11y-btn" data-font-scale="large" aria-pressed="false" aria-label="Cỡ chữ lớn hơn">
+            A+ Lớn
+          </button>
+          <button type="button" class="a11y-btn" data-font-scale="xlarge" aria-pressed="false" aria-label="Cỡ chữ rất lớn">
+            A++ Rất lớn
+          </button>
+        </div>
+
+        <button type="button" id="toggle-contrast" class="a11y-btn" aria-pressed="false">
+          Tương phản cao
+        </button>
+
+        <button type="button" id="toggle-spacing" class="a11y-btn" aria-pressed="false">
+          Giãn chữ dễ đọc
+        </button>
+
+        <button type="button" id="toggle-motion" class="a11y-btn" aria-pressed="false">
+          Giảm chuyển động
+        </button>
+
+        <button type="button" id="btn-read-page" class="a11y-btn a11y-btn--accent" aria-pressed="false">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+            <path d="M11 5L6 9H3v6h3l5 4V5z" fill="currentColor"/>
+            <path d="M15.5 8.5a5 5 0 0 1 0 7M18.5 5.5a9 9 0 0 1 0 13" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none"/>
+          </svg>
+          <span>Nghe giới thiệu</span>
+        </button>
+
+        <button type="button" id="btn-stop-speech" class="a11y-btn" hidden>
+          Dừng đọc
+        </button>
+
+        <button type="button" id="btn-reset-a11y" class="a11y-btn" aria-label="Đặt lại tất cả cài đặt hỗ trợ tiếp cận">
+          Đặt lại
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Main Header & Navigation -->
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a href="#noi-dung-chinh" class="brand" aria-label="Quán Hủ Tiếu LUCKY - Trang chủ">
+        <span class="brand__mark" aria-hidden="true">
+          <svg viewBox="0 0 64 64" width="40" height="40">
+            <rect width="64" height="64" rx="16" fill="#8C2D19"/>
+            <path d="M22 14c-2 4 2 6 0 10M32 11c-2 4 2 6 0 10M42 14c-2 4 2 6 0 10" stroke="#F8D28A" stroke-width="3" stroke-linecap="round" fill="none"/>
+            <path d="M12 31h40c0 12.5-8.5 21-20 21S12 43.5 12 31z" fill="#FFF7EB"/>
+            <path d="M15 33h34c-2 7-8.5 11.5-17 11.5S17 40 15 33z" fill="#E89E3C"/>
+            <rect x="21" y="52" width="22" height="4" rx="2" fill="#F8D28A"/>
+          </svg>
+        </span>
+        <span class="brand__text">
+          <strong class="brand__name">Quán Hủ Tiếu LUCKY</strong>
+          <span class="brand__sub">126B Nguyễn Trung Trực, P. Long An, Tây Ninh</span>
+        </span>
+      </a>
+
+      <nav class="site-nav" aria-label="Điều hướng chính">
+        <ul class="site-nav__list">
+          <li><a class="site-nav__link" href="#thong-tin-quan">Giờ mở &amp; Địa chỉ</a></li>
+          <li><a class="site-nav__link" href="#thuc-don">Thực đơn</a></li>
+          <li><a class="site-nav__link" href="#dat-mon">Soạn đơn nhanh</a></li>
+          <li><a class="site-nav__link" href="#ho-tro-khiem-khuyet">Hỗ trợ khách</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main id="noi-dung-chinh" tabindex="-1">
+    <!-- Hero Section -->
+    <section class="hero" aria-labelledby="hero-heading">
+      <div class="container hero__grid">
+        <div class="hero__content">
+          <p class="status-badge" role="note">
+            <span class="status-badge__dot" aria-hidden="true"></span>
+            <span>Mở cửa từ <strong>06:00 sáng</strong> đến khi hết (thường khoảng <strong>07:00 sáng</strong>)</span>
+          </p>
+
+          <h1 id="hero-heading" class="hero__title">Quán Hủ Tiếu LUCKY</h1>
+
+          <p class="hero__lead">
+            Nồi nước dùng ninh xương ngọt thanh từ sớm tinh mơ, sợi hủ tiếu dai mềm cùng các món ăn kèm tươi ngon:
+            <strong>Sườn, Hải sản, Thập cẩm, Giò heo, Lòng heo</strong>. Phục vụ tận tình, dễ tiếp cận cho mọi thực khách.
+          </p>
+
+          <div class="hero__actions">
+            <a class="btn btn--primary" href="#thuc-don">
+              <span>Xem thực đơn (40.000đ – 45.000đ)</span>
+            </a>
+
+            <a class="btn btn--secondary" href="#thong-tin-quan">
+              <span>Xem giờ mở &amp; địa chỉ</span>
+            </a>
+
+            <button type="button" id="btn-hero-listen" class="btn btn--outline">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                <path d="M11 5L6 9H3v6h3l5 4V5z" fill="currentColor"/>
+                <path d="M15.5 8.5a5 5 0 0 1 0 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none"/>
+              </svg>
+              <span>Nghe thông tin quán</span>
+            </button>
+          </div>
+        </div>
+
+        <figure class="hero__visual">
+          <img
+            src="./assets/hero-hu-tieu.svg"
+            alt="Minh họa tô hủ tiếu nóng hổi của Quán Hủ Tiếu LUCKY gồm sườn non, giò heo, tôm tươi, hành lá, tỏi phi và đĩa chanh ớt"
+            width="640"
+            height="480"
+            class="hero__image"
+          >
+          <figcaption class="hero__caption">
+            Hình minh họa tô hủ tiếu sáng nóng hổi phục vụ từ 06:00 sáng tại Quán Hủ Tiếu LUCKY.
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- Essential Info Cards -->
+    <section id="thong-tin-quan" class="info-section" aria-labelledby="info-heading">
+      <div class="container">
+        <h2 id="info-heading" class="section-heading">Thông tin nhanh về quán</h2>
+        <div class="info-grid">
+          <!-- Hours Card -->
+          <article class="info-card">
+            <div class="info-card__header">
+              <span class="info-card__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="26" height="26">
+                  <circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/>
+                  <path d="M12 7v5l3.5 2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                </svg>
+              </span>
+              <h3 class="info-card__title">Giờ mở cửa</h3>
+            </div>
+            <p class="info-card__value">06:00 sáng – đến khi hết</p>
+            <p class="info-card__note">
+              <strong>Lưu ý:</strong> Quán bán buổi sáng, thường hết sớm vào khoảng <strong>07:00 sáng</strong>. Quý khách nên ghé sớm để thưởng thức đầy đủ các món.
+            </p>
+          </article>
+
+          <!-- Address Card -->
+          <article class="info-card">
+            <div class="info-card__header">
+              <span class="info-card__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="26" height="26">
+                  <path d="M12 21s-7-6.2-7-11.5a7 7 0 1 1 14 0C19 14.8 12 21 12 21z" fill="none" stroke="currentColor" stroke-width="2"/>
+                  <circle cx="12" cy="9.5" r="2.5" fill="currentColor"/>
+                </svg>
+              </span>
+              <h3 class="info-card__title">Địa chỉ quán</h3>
+            </div>
+            <p class="info-card__value" id="shop-address">
+              126B Nguyễn Trung Trực, Phường Long An, Tỉnh Tây Ninh
+            </p>
+            <div class="info-card__actions">
+              <a
+                class="btn btn--small btn--secondary"
+                href="https://www.google.com/maps/search/?api=1&query=126B+Nguy%E1%BB%85n+Trung+Tr%E1%BB%B1c%2C+Ph%C6%B0%E1%BB%9Dng+Long+An%2C+T%E1%BB%89nh+T%C3%A2y+Ninh"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Mở bản đồ Google Maps chỉ đường đến 126B Nguyễn Trung Trực, Phường Long An, Tỉnh Tây Ninh (mở tab mới)"
+              >
+                Chỉ đường Google Maps
+              </a>
+              <button type="button" class="btn btn--small btn--outline copy-btn" data-copy-text="126B Nguyễn Trung Trực, Phường Long An, Tỉnh Tây Ninh" data-copy-label="địa chỉ quán">
+                Sao chép địa chỉ
+              </button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section id="thuc-don" class="menu-section" aria-labelledby="menu-heading">
+      <div class="container">
+        <div class="section-header-row">
+          <div>
+            <h2 id="menu-heading" class="section-heading">Thực đơn Hủ Tiếu LUCKY</h2>
+            <p class="section-subtitle">
+              Giá niêm yết rõ ràng, đầy đặn mỗi tô. Quý khách có thể bấm nút <strong>Nghe món</strong> hoặc <strong>Chọn món</strong> để soạn đơn nhanh.
+            </p>
+          </div>
+
+          <div class="menu-toolbar">
+            <div class="filter-group" role="group" aria-label="Lọc thực đơn theo giá">
+              <button type="button" class="filter-btn" data-filter="all" aria-pressed="true">Tất cả (5 món)</button>
+              <button type="button" class="filter-btn" data-filter="40000" aria-pressed="false">Giá 40.000đ</button>
+              <button type="button" class="filter-btn" data-filter="45000" aria-pressed="false">Giá 45.000đ</button>
+            </div>
+            <button type="button" id="btn-read-menu" class="btn btn--small btn--outline">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                <path d="M11 5L6 9H3v6h3l5 4V5z" fill="currentColor"/>
+                <path d="M15.5 8.5a5 5 0 0 1 0 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none"/>
+              </svg>
+              <span>Đọc toàn bộ thực đơn</span>
+            </button>
+          </div>
+        </div>
+
+        <ul class="menu-grid" id="menu-list">
+          <!-- Dish 1: Sườn -->
+          <li class="menu-card" data-id="suon" data-name="Hủ tiếu Sườn" data-price="45000">
+            <div class="menu-card__top">
+              <div>
+                <span class="menu-card__tag">Đặc trưng buổi sáng</span>
+                <h3 class="menu-card__title">Hủ tiếu Sườn</h3>
+              </div>
+              <p class="menu-card__price" aria-label="Giá 45 nghìn đồng">45.000đ</p>
+            </div>
+            <p class="menu-card__desc">
+              Sườn non hầm mềm rục, giữ trọn vị ngọt tự nhiên của thịt hòa cùng nước dùng thanh trong và hành phi thơm.
+            </p>
+            <div class="menu-card__footer">
+              <button
+                type="button"
+                class="btn btn--small btn--outline speak-item-btn"
+                data-speech="Hủ tiếu Sườn, giá 45 nghìn đồng. Sườn non hầm mềm rục, nước dùng thanh trong."
+                aria-label="Nghe mô tả món Hủ tiếu Sườn giá 45.000 đồng"
+              >
+                Nghe món
+              </button>
+              <div class="stepper" role="group" aria-label="Chọn số lượng Hủ tiếu Sườn">
+                <button type="button" class="stepper__btn" data-action="decrease" aria-label="Giảm 1 tô Hủ tiếu Sườn">−</button>
+                <span class="stepper__count" aria-live="polite">0</span>
+                <button type="button" class="stepper__btn" data-action="increase" aria-label="Thêm 1 tô Hủ tiếu Sườn">+</button>
+              </div>
+            </div>
+          </li>
+
+          <!-- Dish 2: Hải sản -->
+          <li class="menu-card" data-id="hai-san" data-name="Hủ tiếu Hải sản" data-price="40000">
+            <div class="menu-card__top">
+              <div>
+                <span class="menu-card__tag">Thanh ngọt tươi ngon</span>
+                <h3 class="menu-card__title">Hủ tiếu Hải sản</h3>
+              </div>
+              <p class="menu-card__price" aria-label="Giá 40 nghìn đồng">40.000đ</p>
+            </div>
+            <p class="menu-card__desc">
+              Hải sản tươi chế biến mỗi sáng, ăn kèm sợi hủ tiếu mềm dai, giá hẹ tươi giòn và chanh ớt đậm vị.
+            </p>
+            <div class="menu-card__footer">
+              <button
+                type="button"
+                class="btn btn--small btn--outline speak-item-btn"
+                data-speech="Hủ tiếu Hải sản, giá 40 nghìn đồng. Hải sản tươi chế biến mỗi sáng, ăn kèm hủ tiếu mềm dai."
+                aria-label="Nghe mô tả món Hủ tiếu Hải sản giá 40.000 đồng"
+              >
+                Nghe món
+              </button>
+              <div class="stepper" role="group" aria-label="Chọn số lượng Hủ tiếu Hải sản">
+                <button type="button" class="stepper__btn" data-action="decrease" aria-label="Giảm 1 tô Hủ tiếu Hải sản">−</button>
+                <span class="stepper__count" aria-live="polite">0</span>
+                <button type="button" class="stepper__btn" data-action="increase" aria-label="Thêm 1 tô Hủ tiếu Hải sản">+</button>
+              </div>
+            </div>
+          </li>
+
+          <!-- Dish 3: Thập cẩm -->
+          <li class="menu-card" data-id="thap-cam" data-name="Hủ tiếu Thập cẩm" data-price="40000">
+            <div class="menu-card__top">
+              <div>
+                <span class="menu-card__tag">Đủ vị truyền thống</span>
+                <h3 class="menu-card__title">Hủ tiếu Thập cẩm</h3>
+              </div>
+              <p class="menu-card__price" aria-label="Giá 40 nghìn đồng">40.000đ</p>
+            </div>
+            <p class="menu-card__desc">
+              Kết hợp hài hòa nhiều loại ăn kèm trong một tô nóng hổi, vừa miệng cho bữa sáng nhanh gọn và no lâu.
+            </p>
+            <div class="menu-card__footer">
+              <button
+                type="button"
+                class="btn btn--small btn--outline speak-item-btn"
+                data-speech="Hủ tiếu Thập cẩm, giá 40 nghìn đồng. Kết hợp hài hòa nhiều loại ăn kèm trong một tô nóng hổi."
+                aria-label="Nghe mô tả món Hủ tiếu Thập cẩm giá 40.000 đồng"
+              >
+                Nghe món
+              </button>
+              <div class="stepper" role="group" aria-label="Chọn số lượng Hủ tiếu Thập cẩm">
+                <button type="button" class="stepper__btn" data-action="decrease" aria-label="Giảm 1 tô Hủ tiếu Thập cẩm">−</button>
+                <span class="stepper__count" aria-live="polite">0</span>
+                <button type="button" class="stepper__btn" data-action="increase" aria-label="Thêm 1 tô Hủ tiếu Thập cẩm">+</button>
+              </div>
+            </div>
+          </li>
+
+          <!-- Dish 4: Giò heo -->
+          <li class="menu-card" data-id="gio-heo" data-name="Hủ tiếu Giò heo" data-price="45000">
+            <div class="menu-card__top">
+              <div>
+                <span class="menu-card__tag">Béo mềm vừa miệng</span>
+                <h3 class="menu-card__title">Hủ tiếu Giò heo</h3>
+              </div>
+              <p class="menu-card__price" aria-label="Giá 45 nghìn đồng">45.000đ</p>
+            </div>
+            <p class="menu-card__desc">
+              Khoanh giò heo làm sạch kỹ, ninh vừa độ để da giòn nhẹ, phần thịt mềm thơm, ăn không bị ngán.
+            </p>
+            <div class="menu-card__footer">
+              <button
+                type="button"
+                class="btn btn--small btn--outline speak-item-btn"
+                data-speech="Hủ tiếu Giò heo, giá 45 nghìn đồng. Khoanh giò heo da giòn nhẹ, phần thịt mềm thơm."
+                aria-label="Nghe mô tả món Hủ tiếu Giò heo giá 45.000 đồng"
+              >
+                Nghe món
+              </button>
+              <div class="stepper" role="group" aria-label="Chọn số lượng Hủ tiếu Giò heo">
+                <button type="button" class="stepper__btn" data-action="decrease" aria-label="Giảm 1 tô Hủ tiếu Giò heo">−</button>
+                <span class="stepper__count" aria-live="polite">0</span>
+                <button type="button" class="stepper__btn" data-action="increase" aria-label="Thêm 1 tô Hủ tiếu Giò heo">+</button>
+              </div>
+            </div>
+          </li>
+
+          <!-- Dish 5: Lòng heo -->
+          <li class="menu-card" data-id="long-heo" data-name="Hủ tiếu Lòng heo" data-price="45000">
+            <div class="menu-card__top">
+              <div>
+                <span class="menu-card__tag">Giòn ngọt hấp dẫn</span>
+                <h3 class="menu-card__title">Hủ tiếu Lòng heo</h3>
+              </div>
+              <p class="menu-card__price" aria-label="Giá 45 nghìn đồng">45.000đ</p>
+            </div>
+            <p class="menu-card__desc">
+              Lòng heo tươi sơ chế sạch sẽ, luộc vừa tới giữ độ giòn ngọt tự nhiên, hợp ăn nóng buổi sớm.
+            </p>
+            <div class="menu-card__footer">
+              <button
+                type="button"
+                class="btn btn--small btn--outline speak-item-btn"
+                data-speech="Hủ tiếu Lòng heo, giá 45 nghìn đồng. Lòng heo tươi sơ chế sạch sẽ, giòn ngọt tự nhiên."
+                aria-label="Nghe mô tả món Hủ tiếu Lòng heo giá 45.000 đồng"
+              >
+                Nghe món
+              </button>
+              <div class="stepper" role="group" aria-label="Chọn số lượng Hủ tiếu Lòng heo">
+                <button type="button" class="stepper__btn" data-action="decrease" aria-label="Giảm 1 tô Hủ tiếu Lòng heo">−</button>
+                <span class="stepper__count" aria-live="polite">0</span>
+                <button type="button" class="stepper__btn" data-action="increase" aria-label="Thêm 1 tô Hủ tiếu Lòng heo">+</button>
+              </div>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Accessible Quick Order Helper -->
+    <section id="dat-mon" class="order-section" aria-labelledby="order-heading">
+      <div class="container">
+        <div class="order-box">
+          <div class="order-box__info">
+            <h2 id="order-heading" class="section-heading">Soạn đơn nhanh (hỗ trợ đặt không cần nói)</h2>
+            <p class="section-subtitle">
+              Quý khách chọn số lượng ở thực đơn phía trên để tính nhẩm tổng tiền và tạo sẵn tin nhắn.
+              Rất hữu ích cho <strong>người khiếm thính, khó nói hoặc muốn đưa màn hình cho quán xem trực tiếp</strong>.
+            </p>
+
+            <div class="order-note-field">
+              <label for="order-note" class="field-label">Ghi chú thêm cho quán (tùy chọn):</label>
+              <input
+                id="order-note"
+                type="text"
+                class="text-input"
+                placeholder="Ví dụ: Không hành, ít nước béo, gói mang về, đến lúc 6h15..."
+                autocomplete="off"
+              >
+            </div>
+          </div>
+
+          <div class="order-box__summary" aria-live="polite">
+            <h3 class="order-summary__title">Đơn nháp của bạn</h3>
+            <div id="order-summary-list" class="order-summary__items">
+              <p class="order-empty">Chưa chọn món nào. Hãy nhấn dấu <strong>+</strong> ở thực đơn bên trên.</p>
+            </div>
+
+            <div class="order-summary__total">
+              <span>Tổng tạm tính:</span>
+              <strong id="order-total">0đ</strong>
+            </div>
+
+            <div class="order-summary__actions">
+              <button type="button" id="btn-copy-order" class="btn btn--primary" disabled>
+                Sao chép đơn hàng
+              </button>
+              <button type="button" id="btn-clear-order" class="btn btn--outline" disabled>
+                Xóa chọn
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Accessibility Support & Tips Section -->
+    <section id="ho-tro-khiem-khuyet" class="a11y-info-section" aria-labelledby="a11y-info-heading">
+      <div class="container">
+        <h2 id="a11y-info-heading" class="section-heading">Thiết kế thân thiện với mọi thực khách</h2>
+        <p class="section-subtitle">
+          Trang web Quán Hủ Tiếu LUCKY được xây dựng theo tiêu chuẩn tiếp cận dễ dàng cho người cao tuổi, người khiếm thị, khiếm thính và người hạn chế vận động.
+        </p>
+
+        <div class="features-grid">
+          <article class="feature-card">
+            <h3 class="feature-card__title">Cho người khiếm thị &amp; thị lực kém</h3>
+            <p class="feature-card__text">
+              Hỗ trợ phóng to chữ lên tới 138%, chế độ tương phản cao, tương thích trình đọc màn hình (NVDA, VoiceOver, TalkBack) và nút <strong>Nghe giới thiệu / Nghe từng món</strong> bằng giọng tiếng Việt.
+            </p>
+          </article>
+
+          <article class="feature-card">
+            <h3 class="feature-card__title">Cho người khiếm thính &amp; khó nói</h3>
+            <p class="feature-card__text">
+              Mọi thông tin giá cả, giờ mở cửa đều hiển thị bằng chữ rõ ràng. Mục <strong>Soạn đơn nhanh</strong> giúp tạo sẵn nội dung đặt món để đưa trực tiếp màn hình tại quầy hoặc sao chép gửi người thân.
+            </p>
+          </article>
+
+          <article class="feature-card">
+            <h3 class="feature-card__title">Cho người dùng bàn phím &amp; hạn chế vận động</h3>
+            <p class="feature-card__text">
+              Toàn bộ nút bấm đều lớn (tối thiểu 48px), khoảng cách thoáng dễ chạm. Có thể điều hướng hoàn toàn bằng phím <code>Tab</code>, <code>Shift + Tab</code> và <code>Enter</code> với khung viền focus đậm rõ nét.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <div>
+        <h2 class="site-footer__brand">Quán Hủ Tiếu LUCKY</h2>
+        <p class="site-footer__meta">Địa chỉ: 126B Nguyễn Trung Trực, Phường Long An, Tỉnh Tây Ninh</p>
+        <p class="site-footer__meta">
+          Mở cửa: 06:00 sáng đến khi hết (thường khoảng 07:00 sáng)
+        </p>
+      </div>
+      <a class="btn btn--small btn--outline footer-top-btn" href="#noi-dung-chinh">Lên đầu trang</a>
+    </div>
+  </footer>
+
+  <script src="./script.js" defer></script>
+</body>
+</html>

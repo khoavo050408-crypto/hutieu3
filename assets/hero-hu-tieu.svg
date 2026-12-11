@@ -1,0 +1,163 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" role="img" aria-labelledby="hero-svg-title hero-svg-desc">
+  <title id="hero-svg-title">Minh họa tô hủ tiếu nóng hổi của Quán Hủ Tiếu LUCKY</title>
+  <desc id="hero-svg-desc">Tô hủ tiếu bằng sứ hoa văn truyền thống đặt trên bàn gỗ buổi sáng với sườn non, giò heo, tôm tươi, hành lá, tỏi phi, kèm đĩa chanh ớt và đũa.</desc>
+  <defs>
+    <linearGradient id="tableGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F6EAD7"/>
+      <stop offset="55%" stop-color="#EAD2B0"/>
+      <stop offset="100%" stop-color="#D7B48A"/>
+    </linearGradient>
+    <radialGradient id="brothGrad" cx="50%" cy="48%" r="52%">
+      <stop offset="0%" stop-color="#F6CE7B"/>
+      <stop offset="68%" stop-color="#DF9D3E"/>
+      <stop offset="100%" stop-color="#B96E1F"/>
+    </radialGradient>
+    <radialGradient id="bowlRim" cx="50%" cy="40%" r="60%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="85%" stop-color="#F4EFE6"/>
+      <stop offset="100%" stop-color="#DCD3C4"/>
+    </radialGradient>
+    <linearGradient id="shrimpGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FF9B6A"/>
+      <stop offset="100%" stop-color="#D94E28"/>
+    </linearGradient>
+    <linearGradient id="ribGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#C98055"/>
+      <stop offset="100%" stop-color="#8C4828"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Warm morning tabletop -->
+  <rect width="640" height="480" rx="28" fill="url(#tableGrad)"/>
+  <ellipse cx="320" cy="40" rx="280" ry="70" fill="#FFF8EC" opacity="0.55"/>
+
+  <!-- Subtle wood grain lines -->
+  <g stroke="#C69D70" stroke-width="1.5" opacity="0.25" fill="none">
+    <path d="M20 90 Q240 75 620 98"/>
+    <path d="M10 210 Q310 198 630 218"/>
+    <path d="M15 390 Q320 405 625 385"/>
+  </g>
+
+  <!-- Side plate: lime wedges and fresh chili -->
+  <g transform="translate(515, 118)">
+    <ellipse cx="4" cy="10" rx="68" ry="52" fill="#8D633A" opacity="0.2"/>
+    <ellipse cx="0" cy="0" rx="68" ry="52" fill="#FAF6EE" stroke="#365E8A" stroke-width="4"/>
+    <ellipse cx="0" cy="0" rx="54" ry="40" fill="none" stroke="#365E8A" stroke-width="1.5" stroke-dasharray="6 5"/>
+    <!-- Lime wedge 1 -->
+    <path d="M-34 8 A28 28 0 0 1 12 -14 L-12 12 Z" fill="#5D9C31"/>
+    <path d="M-28 6 A21 21 0 0 1 6 -10 L-10 8 Z" fill="#B6E061"/>
+    <!-- Lime wedge 2 -->
+    <path d="M-6 24 A26 26 0 0 0 36 4 L12 0 Z" fill="#4E8B27"/>
+    <path d="M-2 18 A20 20 0 0 0 30 5 L12 2 Z" fill="#BCE36A"/>
+    <!-- Chili slices -->
+    <circle cx="24" cy="-16" r="6" fill="#C92A1E"/>
+    <circle cx="24" cy="-16" r="2.2" fill="#FBE58C"/>
+    <circle cx="38" cy="-8" r="5.5" fill="#C92A1E"/>
+    <circle cx="38" cy="-8" r="2" fill="#FBE58C"/>
+    <circle cx="14" cy="-24" r="5" fill="#B52217"/>
+    <circle cx="14" cy="-24" r="1.8" fill="#FBE58C"/>
+  </g>
+
+  <!-- Chopsticks -->
+  <g transform="translate(462, 290) rotate(-18)">
+    <rect x="0" y="0" width="170" height="7" rx="3.5" fill="#5A2F1B"/>
+    <rect x="0" y="14" width="170" height="7" rx="3.5" fill="#6D3A22"/>
+    <rect x="135" y="0" width="24" height="7" rx="2" fill="#D49B4B"/>
+    <rect x="135" y="14" width="24" height="7" rx="2" fill="#D49B4B"/>
+  </g>
+
+  <!-- Ceramic spoon -->
+  <g transform="translate(108, 345) rotate(24)">
+    <ellipse cx="0" cy="0" rx="28" ry="20" fill="#FFFDF9" stroke="#365E8A" stroke-width="3"/>
+    <ellipse cx="0" cy="0" rx="18" ry="11" fill="#F2ECE0"/>
+    <rect x="-6" y="16" width="12" height="58" rx="6" fill="#FFFDF9" stroke="#365E8A" stroke-width="2.5"/>
+  </g>
+
+  <!-- Bowl shadow -->
+  <ellipse cx="295" cy="276" rx="205" ry="155" fill="#6F4420" opacity="0.24"/>
+
+  <!-- Main ceramic bowl -->
+  <ellipse cx="290" cy="255" rx="200" ry="156" fill="url(#bowlRim)" stroke="#2E547D" stroke-width="5"/>
+  <ellipse cx="290" cy="255" rx="186" ry="144" fill="none" stroke="#365E8A" stroke-width="2" stroke-dasharray="10 7"/>
+
+  <!-- Broth surface -->
+  <ellipse cx="290" cy="256" rx="172" ry="130" fill="url(#brothGrad)"/>
+  <!-- Broth sheen -->
+  <ellipse cx="235" cy="198" rx="75" ry="26" fill="#FFF2C7" opacity="0.28"/>
+
+  <!-- Rice noodles (Hủ tiếu) -->
+  <g fill="none" stroke="#FFF9EE" stroke-width="6.5" stroke-linecap="round" opacity="0.95">
+    <path d="M180 265 C215 215, 290 210, 340 260"/>
+    <path d="M190 285 C235 235, 315 235, 365 282"/>
+    <path d="M205 305 C255 255, 325 255, 375 298"/>
+    <path d="M225 322 C270 280, 330 280, 368 318"/>
+    <path d="M210 245 C255 225, 310 228, 345 248"/>
+  </g>
+  <g fill="none" stroke="#EFE2C6" stroke-width="3" stroke-linecap="round" opacity="0.75">
+    <path d="M195 274 C240 225, 305 225, 355 270"/>
+    <path d="M215 296 C265 248, 320 250, 362 292"/>
+  </g>
+
+  <!-- Braised Pork Rib (Sườn) -->
+  <g transform="translate(192, 195) rotate(-22)">
+    <rect x="-44" y="-14" width="96" height="32" rx="14" fill="#F2E2CC"/>
+    <rect x="-34" y="-20" width="76" height="44" rx="16" fill="url(#ribGrad)"/>
+    <path d="M-24 -6 Q0 -14 26 -4" stroke="#E2AD86" stroke-width="3" fill="none" opacity="0.7"/>
+  </g>
+
+  <!-- Sliced Pork Hock (Giò heo) -->
+  <g transform="translate(302, 185) rotate(8)">
+    <ellipse cx="0" cy="0" rx="44" ry="28" fill="#E8B89A" stroke="#8C4828" stroke-width="3"/>
+    <ellipse cx="2" cy="2" rx="30" ry="18" fill="#C97E5B"/>
+    <circle cx="4" cy="2" r="9" fill="#F7E5CE"/>
+  </g>
+
+  <!-- Fresh Shrimp (Hải sản) -->
+  <g transform="translate(382, 245) rotate(12)">
+    <path d="M-12 -22 C22 -28, 42 -4, 30 24 C22 36, 2 34, -4 20 C8 18, 16 6, 12 -4 C8 -12, -2 -14, -12 -22 Z" fill="url(#shrimpGrad)"/>
+    <path d="M18 -14 L6 -6 M26 -2 L10 3 M26 12 L10 12" stroke="#FFF2E6" stroke-width="2" stroke-linecap="round"/>
+    <path d="M-4 20 L-18 32 L-6 34 Z" fill="#D94E28"/>
+  </g>
+  <g transform="translate(345, 298) rotate(38)">
+    <path d="M-10 -18 C18 -24, 34 -2, 24 20 C17 30, 0 28, -4 16 C6 14, 12 4, 8 -4 C6 -10, -2 -12, -10 -18 Z" fill="url(#shrimpGrad)"/>
+    <path d="M14 -10 L4 -4 M20 1 L7 4" stroke="#FFF2E6" stroke-width="1.8" stroke-linecap="round"/>
+  </g>
+
+  <!-- Minced pork / heart slices accent (Thập cẩm & Lòng heo) -->
+  <g fill="#B87A56">
+    <ellipse cx="215" cy="295" rx="16" ry="11"/>
+    <ellipse cx="242" cy="318" rx="15" ry="10"/>
+    <circle cx="176" cy="252" r="9"/>
+    <circle cx="190" cy="264" r="8"/>
+  </g>
+
+  <!-- Crispy fried garlic & chopped scallions/chives -->
+  <g transform="translate(278, 252)">
+    <circle cx="-12" cy="-4" r="5" fill="#D98A2B"/>
+    <circle cx="0" cy="-8" r="5.5" fill="#E39A39"/>
+    <circle cx="12" cy="-2" r="5" fill="#C97A22"/>
+    <circle cx="-5" cy="5" r="4.5" fill="#E39A39"/>
+    <circle cx="8" cy="7" r="4.5" fill="#D98A2B"/>
+  </g>
+  <!-- Green scallions & chives -->
+  <g stroke="#2F853B" stroke-width="5" stroke-linecap="round">
+    <line x1="230" y1="235" x2="244" y2="229"/>
+    <line x1="258" y1="224" x2="274" y2="220"/>
+    <line x1="312" y1="232" x2="328" y2="224"/>
+    <line x1="210" y1="278" x2="226" y2="273"/>
+    <line x1="295" y1="312" x2="313" y2="306"/>
+  </g>
+  <g fill="#45A84F">
+    <circle cx="272" cy="242" r="4"/>
+    <circle cx="290" cy="266" r="4"/>
+    <circle cx="264" cy="272" r="4"/>
+    <circle cx="305" cy="246" r="4"/>
+  </g>
+
+  <!-- Gentle rising steam -->
+  <g fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" opacity="0.65">
+    <path d="M210 132 C198 110, 222 92, 208 68"/>
+    <path d="M290 118 C278 94, 304 76, 288 50"/>
+    <path d="M368 134 C356 112, 380 94, 366 70"/>
+  </g>
+</svg>

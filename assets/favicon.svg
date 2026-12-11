@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Biểu tượng Quán Hủ Tiếu LUCKY">
+  <rect width="64" height="64" rx="16" fill="#8C2D19"/>
+  <path d="M22 14c-2 4 2 6 0 10M32 11c-2 4 2 6 0 10M42 14c-2 4 2 6 0 10" stroke="#F8D28A" stroke-width="3" stroke-linecap="round" fill="none"/>
+  <path d="M12 31h40c0 12.5-8.5 21-20 21S12 43.5 12 31z" fill="#FFF7EB"/>
+  <path d="M15 33h34c-2 7-8.5 11.5-17 11.5S17 40 15 33z" fill="#E89E3C"/>
+  <rect x="21" y="52" width="22" height="4" rx="2" fill="#F8D28A"/>
+  <line x1="39" y1="22" x2="54" y2="16" stroke="#F8D28A" stroke-width="3" stroke-linecap="round"/>
+  <line x1="41" y1="27" x2="56" y2="23" stroke="#F8D28A" stroke-width="3" stroke-linecap="round"/>
+</svg>
